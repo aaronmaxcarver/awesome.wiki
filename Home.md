@@ -13,6 +13,6 @@
 
 ## Building your own projects after CS50
 * Picking a Technology Stack
-  * [Frontend]()
-  * [Backend (servers)]()
-  * [Database]()
+  * Frontend - _to be written_
+  * Backend (servers) - _to be written_
+  * Database - _to be written_
