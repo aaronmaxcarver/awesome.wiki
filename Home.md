@@ -5,7 +5,7 @@
 * [(2) Startups](https://github.com/aaronmaxcarver/awesome/wiki/(2)-Startups)
 * [(3) Building Products](https://github.com/aaronmaxcarver/awesome/wiki/(3)-Building-Products)
 * [(4) Building Cloud Software](https://github.com/aaronmaxcarver/awesome/wiki/(4)-Building-Cloud-Software)
-* [(5) Theory and practice of the development of "Programming Systems Products"]()
+* [(5) Theory and practice of the development of "Programming Systems Products"](https://github.com/aaronmaxcarver/awesome/wiki/(5)-Wisdom-and-Theory-for-building-Programming-Systems-Products)
 
 ## Learning to build cloud software products 
 1. [CS50](https://cs50.harvard.edu/x)
