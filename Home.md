@@ -23,11 +23,11 @@
     * [Tailwind CSS](https://tailwindcss.com/)
       * [Net Ninja's Tailwind CSS Tutorial](https://youtube.com/playlist?list=PL4cUxeGkcC9gpXORlEHjc5bgnIi5HEGhw)
     * At some point, switch from Create React App to [Vite](https://vitejs.dev/)
-  * Backend - Server
+  * **Backend - Server**
     * [Node.js](https://nodejs.org/en) + [Express](https://expressjs.com/)
       * [Net Ninja's Node.js Crash Course Tutorial](https://youtube.com/playlist?list=PL4cUxeGkcC9jsz4LDYc6kv3ymONOKxwBU)
       * [Academind's NodeJS - The Complete Guide](https://www.udemy.com/course/nodejs-the-complete-guide/)
-  * Backend - Database
+  * **Backend - Database**
     * [PostgreSQL](https://www.postgresql.org/)
       * [pgadmin](https://www.pgadmin.org/download/) - a GUI for interacting with a postgres database
       * [Stephen Grider's SQL and PostgreSQL: The Complete Developer's Guide](https://www.udemy.com/course/sql-and-postgresql/)
