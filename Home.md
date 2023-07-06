@@ -12,6 +12,10 @@
 2. Build your own software projects
 
 ## Building your own software projects after CS50
+* JavaScript - pick any of these 
+  * [Academind's JavaScript - The Complete Guide](https://www.udemy.com/course/javascript-the-complete-guide-2020-beginner-advanced/)
+  * [Stephen Grider's Modern JavaScript Bootcamp](https://www.udemy.com/course/javascript-beginners-complete-tutorial/)
+  * [Brad Traversy's Modern JavaScript course](https://www.udemy.com/course/modern-javascript-from-the-beginning/)
 * A nice starter stack
   * **Frontend**
     * [React](https://react.dev/) via [Create React App](https://create-react-app.dev/)
