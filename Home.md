@@ -52,3 +52,11 @@
   * **For thinking through examples of designing web software systems:** [System Design Interview](https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF/ref=sr_1_1?crid=33XDLLA5COZ9A&keywords=system+design+interview&qid=1638923546&sprefix=system+design+in%2Caps%2C206&sr=8-1)
 * Deploying to the cloud
   * All things AWS... (section to be written)
+
+
+## Top Three Factors for choosing a Co-Founder (from a [lecture](https://startupclass.samaltman.com/courses/lec02/) by Sam Altman)
+- Someone who is an exceptional person
+  - In a phrase, "relentlessly resourceful"
+  - To use an archetype from Hollywood, you're looking for a "James Bond" type - "unflappable, tough, they know what to do in every situation, they act quickly, they're decisive, they're creative, and they're ready for anything"
+- Someone you trust
+- Someone you enjoy spending time with
