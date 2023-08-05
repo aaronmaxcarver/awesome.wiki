@@ -25,7 +25,8 @@ twitter.com##aside[aria-label="Who to follow"]
 twitter.com##div[aria-label="Timeline: Trending now"]
 ```
 
-![Screenshot 2023-08-01 at 11 34 21 PM](https://github.com/chrtHub/wiki/assets/59704103/3f0aa986-4b94-4ee6-b18f-f3c3012b67ea)
+![filter_list](https://github.com/aaronmaxcarver/awesome/assets/59704103/95b189dc-e35f-403e-a0e4-89736c7844b5)
+
 
 ## Other
 * Cloudflare WARP desktop application is a nice and free VPN
