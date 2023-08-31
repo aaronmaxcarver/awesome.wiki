@@ -18,8 +18,10 @@
   * [Brad Traversy's Modern JavaScript course](https://www.udemy.com/course/modern-javascript-from-the-beginning/)
 * A nice starter stack
   * **Frontend**
-    * [React](https://react.dev/) via [Create React App](https://create-react-app.dev/)
+    * React via [Create React App](https://create-react-app.dev/)
+        * Super quick intros - [Mosh](https://www.youtube.com/watch?v=SqcY0GlETPk) and [Web Dev Simplified](https://www.youtube.com/watch?v=Rh3tobg7hEo)
         * Quick intro - [Net Ninja's Full Modern React Tutorial](https://youtube.com/playlist?list=PL4cUxeGkcC9gZD-Tvwfod2gaISzfRiP9d)
+        * Read the [React Docs](https://react.dev/) and build the tic-tac-toe example app
         * Longer intro - pick either of:
           * [Academind's React- The Complete Guide](https://www.udemy.com/course/react-the-complete-guide-incl-redux/)
           * [Stephen Grider's Modern React with Redux](https://www.udemy.com/course/react-redux/)
