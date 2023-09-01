@@ -12,7 +12,7 @@
 2. Build your own software projects
 
 ## Building your own software projects after CS50
-* JavaScript - 
+* JavaScript 
   * Courses (pick any one of these)
     * [Academind's JavaScript - The Complete Guide](https://www.udemy.com/course/javascript-the-complete-guide-2020-beginner-advanced/)
     * [Stephen Grider's Modern JavaScript Bootcamp](https://www.udemy.com/course/javascript-beginners-complete-tutorial/)
@@ -35,6 +35,7 @@
       * [Net Ninja's Tailwind CSS Tutorial](https://youtube.com/playlist?list=PL4cUxeGkcC9gpXORlEHjc5bgnIi5HEGhw)
     * At some point, switch from Create React App to [Vite](https://vitejs.dev/)
   * **Backend - Server**
+    * (if you want to use Python instead of JavaScript for the backend, use [FastAPI](https://fastapi.tiangolo.com/). Just go use the FastAPI docs, they're amazing.)
     * [Node.js](https://nodejs.org/en) + [Express](https://expressjs.com/)
       * [Net Ninja's Node.js Crash Course Tutorial](https://youtube.com/playlist?list=PL4cUxeGkcC9jsz4LDYc6kv3ymONOKxwBU)
       * [Academind's NodeJS - The Complete Guide](https://www.udemy.com/course/nodejs-the-complete-guide/)
