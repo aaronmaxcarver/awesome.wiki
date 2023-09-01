@@ -12,10 +12,15 @@
 2. Build your own software projects
 
 ## Building your own software projects after CS50
-* JavaScript - pick any of these 
-  * [Academind's JavaScript - The Complete Guide](https://www.udemy.com/course/javascript-the-complete-guide-2020-beginner-advanced/)
-  * [Stephen Grider's Modern JavaScript Bootcamp](https://www.udemy.com/course/javascript-beginners-complete-tutorial/)
-  * [Brad Traversy's Modern JavaScript course](https://www.udemy.com/course/modern-javascript-from-the-beginning/)
+* JavaScript - 
+  * Courses (pick any one of these)
+    * [Academind's JavaScript - The Complete Guide](https://www.udemy.com/course/javascript-the-complete-guide-2020-beginner-advanced/)
+    * [Stephen Grider's Modern JavaScript Bootcamp](https://www.udemy.com/course/javascript-beginners-complete-tutorial/)
+    * [Brad Traversy's Modern JavaScript course](https://www.udemy.com/course/modern-javascript-from-the-beginning/)
+  * Also
+    * Nice notes and practice questions - [W3 School JavaScript](https://www.w3schools.com/js/default.asp)
+  * References
+    * Complete (and awesome) documentation of JavaScript in the browser - [MDN](https://developer.mozilla.org/en-US/), e.g. for [how to push onto an array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push)
 * A nice starter stack
   * **Frontend**
     * React via [Create React App](https://create-react-app.dev/)
