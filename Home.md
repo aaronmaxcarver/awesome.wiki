@@ -12,6 +12,8 @@
 2. Build your own software projects
 
 ## Building your own software projects after CS50
+
+### A nice starter language
 * JavaScript 
   * Courses (pick any one of these)
     * [Academind's JavaScript - The Complete Guide](https://www.udemy.com/course/javascript-the-complete-guide-2020-beginner-advanced/)
@@ -21,44 +23,49 @@
     * Nice notes and practice questions - [W3 School JavaScript](https://www.w3schools.com/js/default.asp)
   * References
     * Complete (and awesome) documentation of JavaScript in the browser - [MDN](https://developer.mozilla.org/en-US/), e.g. for [how to push onto an array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push)
-* A nice starter stack
-  * **Frontend**
-    * React via [Create React App](https://create-react-app.dev/)
-        * Super quick intros - [Mosh](https://www.youtube.com/watch?v=SqcY0GlETPk) and [Web Dev Simplified](https://www.youtube.com/watch?v=Rh3tobg7hEo)
-        * Quick intro - [Net Ninja's Full Modern React Tutorial](https://youtube.com/playlist?list=PL4cUxeGkcC9gZD-Tvwfod2gaISzfRiP9d)
-        * Read the [React Docs](https://react.dev/) and build the tic-tac-toe example app
-        * Longer intro - pick either of:
-          * [Academind's React- The Complete Guide](https://www.udemy.com/course/react-the-complete-guide-incl-redux/)
-          * [Stephen Grider's Modern React with Redux](https://www.udemy.com/course/react-redux/)
-        * [Optional] Go deep course - [Kent C. Dodds' Epic React](https://epicreact.dev/)
-    * [Tailwind CSS](https://tailwindcss.com/)
-      * [Net Ninja's Tailwind CSS Tutorial](https://youtube.com/playlist?list=PL4cUxeGkcC9gpXORlEHjc5bgnIi5HEGhw)
-    * At some point, switch from Create React App to [Vite](https://vitejs.dev/)
-  * **Backend - Server**
-    * (if you want to use Python instead of JavaScript for the backend, use [FastAPI](https://fastapi.tiangolo.com/). Just go use the FastAPI docs, they're amazing.)
-    * [Node.js](https://nodejs.org/en) + [Express](https://expressjs.com/)
-      * [Net Ninja's Node.js Crash Course Tutorial](https://youtube.com/playlist?list=PL4cUxeGkcC9jsz4LDYc6kv3ymONOKxwBU)
-      * [Academind's NodeJS - The Complete Guide](https://www.udemy.com/course/nodejs-the-complete-guide/)
-  * **Backend - Database**
-    * [PostgreSQL](https://www.postgresql.org/)
-      * [pgadmin](https://www.pgadmin.org/download/) - a GUI for interacting with a postgres database
-      * [Stephen Grider's SQL and PostgreSQL: The Complete Developer's Guide](https://www.udemy.com/course/sql-and-postgresql/)
-    * [MongoDB](https://www.mongodb.com/) ([NoSQL](https://www.mongodb.com/nosql-explained))
-      * [MongoDB Compass](https://www.mongodb.com/products/compass) - a GUI for interacting with a MongoDB database
-      * [Net Ninja's Complete MongoDB Tutorial](https://www.youtube.com/playlist?list=PL4cUxeGkcC9h77dJ-QJlwGlZlTd4ecZOA)
-  * **Full-stack**
+
+### A nice starter stack
+* **Frontend**
+  * React via [Create React App](https://create-react-app.dev/)
+      * Super quick intros - [Mosh](https://www.youtube.com/watch?v=SqcY0GlETPk) and [Web Dev Simplified](https://www.youtube.com/watch?v=Rh3tobg7hEo)
+      * Quick intro - [Net Ninja's Full Modern React Tutorial](https://youtube.com/playlist?list=PL4cUxeGkcC9gZD-Tvwfod2gaISzfRiP9d)
+      * Read the [React Docs](https://react.dev/) and build the tic-tac-toe example app
+      * Longer intro - pick either of:
+        * [Academind's React- The Complete Guide](https://www.udemy.com/course/react-the-complete-guide-incl-redux/)
+        * [Stephen Grider's Modern React with Redux](https://www.udemy.com/course/react-redux/)
+      * [Optional] Go deep course - [Kent C. Dodds' Epic React](https://epicreact.dev/)
+  * [Tailwind CSS](https://tailwindcss.com/)
+    * [Net Ninja's Tailwind CSS Tutorial](https://youtube.com/playlist?list=PL4cUxeGkcC9gpXORlEHjc5bgnIi5HEGhw)
+  * At some point, switch from Create React App to [Vite](https://vitejs.dev/)
+* **Backend - Server**
+  * (if you want to use Python instead of JavaScript for the backend, use [FastAPI](https://fastapi.tiangolo.com/). Just go use the FastAPI docs, they're amazing.)
+  * [Node.js](https://nodejs.org/en) + [Express](https://expressjs.com/)
+    * [Net Ninja's Node.js Crash Course Tutorial](https://youtube.com/playlist?list=PL4cUxeGkcC9jsz4LDYc6kv3ymONOKxwBU)
+    * [Academind's NodeJS - The Complete Guide](https://www.udemy.com/course/nodejs-the-complete-guide/)
+* **Backend - Database**
+  * [PostgreSQL](https://www.postgresql.org/)
+    * [pgadmin](https://www.pgadmin.org/download/) - a GUI for interacting with a postgres database
+    * [Stephen Grider's SQL and PostgreSQL: The Complete Developer's Guide](https://www.udemy.com/course/sql-and-postgresql/)
+  * [MongoDB](https://www.mongodb.com/) ([NoSQL](https://www.mongodb.com/nosql-explained))
+    * [MongoDB Compass](https://www.mongodb.com/products/compass) - a GUI for interacting with a MongoDB database
+    * [Net Ninja's Complete MongoDB Tutorial](https://www.youtube.com/playlist?list=PL4cUxeGkcC9h77dJ-QJlwGlZlTd4ecZOA)
+
+### Full-stack
     * The instructors mentioned above, and several others, have very nice full stack courses. Doing 1 or 2 that seem interesting is probably helpful after learning how to use the components of the stack. Or...doing a full-stack tutorial before you know how to use the components might offer an interesting preview of what's to come. 
-  * **Git**
+
+### Git
     * At some point, you'll want to use version control. When that happens, learn about Git and GitHub. Choose either of these:
       * [Academind's Git & GitHub Bootcamp](https://www.udemy.com/course/git-github-practical-guide/)
       * [Colt Steele's Git & GitHub Bootcamp](https://www.udemy.com/course/git-and-github-bootcamp/)
     * The [Pro Git Book](https://git-scm.com/book/en/v2) is a complete reference handbook for Git
-* The books to read
+
+### Books to read
   * **For JavaScript:** At some point (probably after you've used JavaScript for dozens of hours with lots of successes and failures), a single cover-to-cover read of [JavaScript: The Definitive Guide](https://www.amazon.com/JavaScript-Definitive-Most-Used-Programming-Language-dp-1491952024/dp/1491952024) is recommended. Double-check that you're buying whatever the newest version is.
   * **For Wisdom:** [The Mythical Man-Month](https://www.amazon.com/Mythical-Man-Month-Software-Engineering-Anniversary/dp/0201835959/ref=sr_1_1?keywords=mythical+man+month&qid=1638923195&sr=8-1)
   * **For Theory:** [Designing Data-Intensive Applications](https://www.amazon.com/Designing-Data-Intensive-Applications-Reliable-Maintainable/dp/1449373321/ref=sr_1_3?crid=40FWN4GTBT0M&keywords=building+data+intensive+applications&qid=1638923766&sprefix=buildind+data+inten%2Caps%2C207&sr=8-3)
   * **For thinking through examples of designing web software systems:** [System Design Interview](https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF/ref=sr_1_1?crid=33XDLLA5COZ9A&keywords=system+design+interview&qid=1638923546&sprefix=system+design+in%2Caps%2C206&sr=8-1)
-* Deploying to the cloud
+
+### Deploying to the cloud
   * All things AWS... (section to be written)
 
 
