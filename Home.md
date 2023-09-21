@@ -30,7 +30,7 @@
         * Longer intro - pick either of:
           * [Academind's React- The Complete Guide](https://www.udemy.com/course/react-the-complete-guide-incl-redux/)
           * [Stephen Grider's Modern React with Redux](https://www.udemy.com/course/react-redux/)
-        * Go deep course - [Kent C. Dodds' Epic React](https://epicreact.dev/)
+        * [Optional] Go deep course - [Kent C. Dodds' Epic React](https://epicreact.dev/)
     * [Tailwind CSS](https://tailwindcss.com/)
       * [Net Ninja's Tailwind CSS Tutorial](https://youtube.com/playlist?list=PL4cUxeGkcC9gpXORlEHjc5bgnIi5HEGhw)
     * At some point, switch from Create React App to [Vite](https://vitejs.dev/)
