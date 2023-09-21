@@ -9,10 +9,10 @@
 * [(5) Theory and practice of the development of "Programming Systems Products"](https://github.com/aaronmaxcarver/awesome/wiki/(5)-Wisdom-and-Theory-for-building-Programming-Systems-Products)
 * [(6) Top Three Factors for choosing a Co-Founder](https://github.com/aaronmaxcarver/awesome/wiki/Top-Three-Factors-for-choosing-a-Co%E2%80%90Founder)
 
-## (1) Do CS50
+## Do CS50
 * [CS50](https://cs50.harvard.edu/x)
 
-## (2) Build your own software projects after CS50
+## Build your own software projects after CS50
 
 ### A nice starter language
 * JavaScript 
