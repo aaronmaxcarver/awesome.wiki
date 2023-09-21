@@ -1,17 +1,11 @@
 **Welcome to the awesome wiki! :sunglasses: :notebook_with_decorative_cover:** (_homage to [https://github.com/sindresorhus/awesome](https://github.com/sindresorhus/awesome)_)
 
-## Philosophy for building valuable products
-* [(1) The Electricity Metaphor](https://github.com/aaronmaxcarver/awesome/wiki/(1)-The-Electricity-Metaphor)
-* [(2) Startups](https://github.com/aaronmaxcarver/awesome/wiki/(2)-Startups)
-* [(3) Building Products](https://github.com/aaronmaxcarver/awesome/wiki/(3)-Building-Products)
-* [(4) Building Cloud Software](https://github.com/aaronmaxcarver/awesome/wiki/(4)-Building-Cloud-Software)
-* [(5) Theory and practice of the development of "Programming Systems Products"](https://github.com/aaronmaxcarver/awesome/wiki/(5)-Wisdom-and-Theory-for-building-Programming-Systems-Products)
+# Learning to build cloud software products 
 
-## Learning to build cloud software products 
-1. [CS50](https://cs50.harvard.edu/x)
-2. Build your own software projects
+## (1) Do CS50
+* [CS50](https://cs50.harvard.edu/x)
 
-## Building your own software projects after CS50
+## (2) Build your own software projects after CS50
 
 ### A nice starter language
 * JavaScript 
@@ -38,10 +32,10 @@
     * [Net Ninja's Tailwind CSS Tutorial](https://youtube.com/playlist?list=PL4cUxeGkcC9gpXORlEHjc5bgnIi5HEGhw)
   * At some point, switch from Create React App to [Vite](https://vitejs.dev/)
 * **Backend - Server**
-  * (if you want to use Python instead of JavaScript for the backend, use [FastAPI](https://fastapi.tiangolo.com/). Just go use the FastAPI docs, they're amazing.)
   * [Node.js](https://nodejs.org/en) + [Express](https://expressjs.com/)
     * [Net Ninja's Node.js Crash Course Tutorial](https://youtube.com/playlist?list=PL4cUxeGkcC9jsz4LDYc6kv3ymONOKxwBU)
     * [Academind's NodeJS - The Complete Guide](https://www.udemy.com/course/nodejs-the-complete-guide/)
+  * If you want to use Python instead of JavaScript for the backend, use [FastAPI](https://fastapi.tiangolo.com/). Just go use the FastAPI docs, they're amazing.
 * **Backend - Database**
   * [PostgreSQL](https://www.postgresql.org/)
     * [pgadmin](https://www.pgadmin.org/download/) - a GUI for interacting with a postgres database
@@ -50,24 +44,30 @@
     * [MongoDB Compass](https://www.mongodb.com/products/compass) - a GUI for interacting with a MongoDB database
     * [Net Ninja's Complete MongoDB Tutorial](https://www.youtube.com/playlist?list=PL4cUxeGkcC9h77dJ-QJlwGlZlTd4ecZOA)
 
-### Full-stack
-    * The instructors mentioned above, and several others, have very nice full stack courses. Doing 1 or 2 that seem interesting is probably helpful after learning how to use the components of the stack. Or...doing a full-stack tutorial before you know how to use the components might offer an interesting preview of what's to come. 
-
 ### Git
-    * At some point, you'll want to use version control. When that happens, learn about Git and GitHub. Choose either of these:
-      * [Academind's Git & GitHub Bootcamp](https://www.udemy.com/course/git-github-practical-guide/)
-      * [Colt Steele's Git & GitHub Bootcamp](https://www.udemy.com/course/git-and-github-bootcamp/)
-    * The [Pro Git Book](https://git-scm.com/book/en/v2) is a complete reference handbook for Git
+* At some point, you'll want to use version control. When that happens, learn about Git and GitHub. Choose either of these:
+  * [Academind's Git & GitHub Bootcamp](https://www.udemy.com/course/git-github-practical-guide/)
+  * [Colt Steele's Git & GitHub Bootcamp](https://www.udemy.com/course/git-and-github-bootcamp/)
+* The [Pro Git Book](https://git-scm.com/book/en/v2) is a complete reference handbook for Git
 
-### Books to read
-  * **For JavaScript:** At some point (probably after you've used JavaScript for dozens of hours with lots of successes and failures), a single cover-to-cover read of [JavaScript: The Definitive Guide](https://www.amazon.com/JavaScript-Definitive-Most-Used-Programming-Language-dp-1491952024/dp/1491952024) is recommended. Double-check that you're buying whatever the newest version is.
-  * **For Wisdom:** [The Mythical Man-Month](https://www.amazon.com/Mythical-Man-Month-Software-Engineering-Anniversary/dp/0201835959/ref=sr_1_1?keywords=mythical+man+month&qid=1638923195&sr=8-1)
-  * **For Theory:** [Designing Data-Intensive Applications](https://www.amazon.com/Designing-Data-Intensive-Applications-Reliable-Maintainable/dp/1449373321/ref=sr_1_3?crid=40FWN4GTBT0M&keywords=building+data+intensive+applications&qid=1638923766&sprefix=buildind+data+inten%2Caps%2C207&sr=8-3)
-  * **For thinking through examples of designing web software systems:** [System Design Interview](https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF/ref=sr_1_1?crid=33XDLLA5COZ9A&keywords=system+design+interview&qid=1638923546&sprefix=system+design+in%2Caps%2C206&sr=8-1)
+### Full-stack
+* The instructors mentioned above, and several others, have very nice full stack courses. Doing 1 or 2 that seem interesting is probably helpful after learning how to use the components of the stack. Or...doing a full-stack tutorial before you know how to use the components might offer an interesting preview of what's to come. 
 
 ### Deploying to the cloud
-  * All things AWS... (section to be written)
+* All things AWS... (section to be written)
 
+### Books to read
+* **For JavaScript:** At some point (probably after you've used JavaScript for dozens of hours with lots of successes and failures), a single cover-to-cover read of [JavaScript: The Definitive Guide](https://www.amazon.com/JavaScript-Definitive-Most-Used-Programming-Language-dp-1491952024/dp/1491952024) is recommended. Double-check that you're buying whatever the newest version is.
+* **For Wisdom:** [The Mythical Man-Month](https://www.amazon.com/Mythical-Man-Month-Software-Engineering-Anniversary/dp/0201835959/ref=sr_1_1?keywords=mythical+man+month&qid=1638923195&sr=8-1)
+* **For Theory:** [Designing Data-Intensive Applications](https://www.amazon.com/Designing-Data-Intensive-Applications-Reliable-Maintainable/dp/1449373321/ref=sr_1_3?crid=40FWN4GTBT0M&keywords=building+data+intensive+applications&qid=1638923766&sprefix=buildind+data+inten%2Caps%2C207&sr=8-3)
+* **For thinking through examples of designing web software systems:** [System Design Interview](https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF/ref=sr_1_1?crid=33XDLLA5COZ9A&keywords=system+design+interview&qid=1638923546&sprefix=system+design+in%2Caps%2C206&sr=8-1)
+
+## Philosophy for building valuable products
+* [(1) The Electricity Metaphor](https://github.com/aaronmaxcarver/awesome/wiki/(1)-The-Electricity-Metaphor)
+* [(2) Startups](https://github.com/aaronmaxcarver/awesome/wiki/(2)-Startups)
+* [(3) Building Products](https://github.com/aaronmaxcarver/awesome/wiki/(3)-Building-Products)
+* [(4) Building Cloud Software](https://github.com/aaronmaxcarver/awesome/wiki/(4)-Building-Cloud-Software)
+* [(5) Theory and practice of the development of "Programming Systems Products"](https://github.com/aaronmaxcarver/awesome/wiki/(5)-Wisdom-and-Theory-for-building-Programming-Systems-Products)
 
 ## Top Three Factors for choosing a Co-Founder (from a [lecture](https://startupclass.samaltman.com/courses/lec02/) by Sam Altman)
 - Someone who is an exceptional person
