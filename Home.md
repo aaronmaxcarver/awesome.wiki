@@ -62,16 +62,11 @@
 * **For Theory:** [Designing Data-Intensive Applications](https://www.amazon.com/Designing-Data-Intensive-Applications-Reliable-Maintainable/dp/1449373321/ref=sr_1_3?crid=40FWN4GTBT0M&keywords=building+data+intensive+applications&qid=1638923766&sprefix=buildind+data+inten%2Caps%2C207&sr=8-3)
 * **For thinking through examples of designing web software systems:** [System Design Interview](https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF/ref=sr_1_1?crid=33XDLLA5COZ9A&keywords=system+design+interview&qid=1638923546&sprefix=system+design+in%2Caps%2C206&sr=8-1)
 
-## Philosophy for building valuable products
+## Contents
+* [(0/Home) Learning to build cloud software products](https://github.com/aaronmaxcarver/awesome/wiki)
 * [(1) The Electricity Metaphor](https://github.com/aaronmaxcarver/awesome/wiki/(1)-The-Electricity-Metaphor)
 * [(2) Startups](https://github.com/aaronmaxcarver/awesome/wiki/(2)-Startups)
 * [(3) Building Products](https://github.com/aaronmaxcarver/awesome/wiki/(3)-Building-Products)
 * [(4) Building Cloud Software](https://github.com/aaronmaxcarver/awesome/wiki/(4)-Building-Cloud-Software)
 * [(5) Theory and practice of the development of "Programming Systems Products"](https://github.com/aaronmaxcarver/awesome/wiki/(5)-Wisdom-and-Theory-for-building-Programming-Systems-Products)
-
-## Top Three Factors for choosing a Co-Founder (from a [lecture](https://startupclass.samaltman.com/courses/lec02/) by Sam Altman)
-- Someone who is an exceptional person
-  - In a phrase, "relentlessly resourceful"
-  - To use an archetype from Hollywood, you're looking for a "James Bond" type - "unflappable, tough, they know what to do in every situation, they act quickly, they're decisive, they're creative, and they're ready for anything"
-- Someone you trust
-- Someone you enjoy spending time with
+* [(6) Top Three Factors for choosing a Co-Founder](https://github.com/aaronmaxcarver/awesome/wiki/(6-Top-Three-Factors-for-choosing-a-Co-Founder))
