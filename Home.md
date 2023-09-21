@@ -1,6 +1,6 @@
 **Welcome to the awesome wiki! :sunglasses: :notebook_with_decorative_cover:** (_homage to [https://github.com/sindresorhus/awesome](https://github.com/sindresorhus/awesome)_)
 
-## Contents
+## Wiki Contents
 * [(0/Home) Learning to build cloud software products](https://github.com/aaronmaxcarver/awesome/wiki)
 * [(1) The Electricity Metaphor](https://github.com/aaronmaxcarver/awesome/wiki/(1)-The-Electricity-Metaphor)
 * [(2) Startups](https://github.com/aaronmaxcarver/awesome/wiki/(2)-Startups)
@@ -8,6 +8,8 @@
 * [(4) Building Cloud Software](https://github.com/aaronmaxcarver/awesome/wiki/(4)-Building-Cloud-Software)
 * [(5) Theory and practice of the development of "Programming Systems Products"](https://github.com/aaronmaxcarver/awesome/wiki/(5)-Wisdom-and-Theory-for-building-Programming-Systems-Products)
 * [(6) Top Three Factors for choosing a Co-Founder](https://github.com/aaronmaxcarver/awesome/wiki/(6)-Top-Three-Factors-for-choosing-a-Co%E2%80%90Founder)
+
+---
 
 ## Do CS50
 * [CS50](https://cs50.harvard.edu/x)
