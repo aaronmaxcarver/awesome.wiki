@@ -7,7 +7,7 @@
 * [(3) Building Products](https://github.com/aaronmaxcarver/awesome/wiki/(3)-Building-Products)
 * [(4) Building Cloud Software](https://github.com/aaronmaxcarver/awesome/wiki/(4)-Building-Cloud-Software)
 * [(5) Theory and practice of the development of "Programming Systems Products"](https://github.com/aaronmaxcarver/awesome/wiki/(5)-Wisdom-and-Theory-for-building-Programming-Systems-Products)
-* [(6) Top Three Factors for choosing a Co-Founder](https://github.com/aaronmaxcarver/awesome/wiki/Top-Three-Factors-for-choosing-a-Co%E2%80%90Founder)
+* [(6) Top Three Factors for choosing a Co-Founder](https://github.com/aaronmaxcarver/awesome/wiki/(6)-Top-Three-Factors-for-choosing-a-Co%E2%80%90Founder)
 
 ## Do CS50
 * [CS50](https://cs50.harvard.edu/x)
