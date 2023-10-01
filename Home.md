@@ -61,7 +61,18 @@
 * The [Pro Git Book](https://git-scm.com/book/en/v2) is a complete reference handbook for Git
 
 ### Full-stack
-* The instructors mentioned above, and several others, have very nice full stack courses. Doing 1 or 2 that seem interesting is probably helpful after learning how to use the components of the stack. Or...doing a full-stack tutorial before you know how to use the components might offer an interesting preview of what's to come. 
+* One gets to choose the components of a stack when doing "full stack" development
+* Typically a frontend framework, backend framework, and database comprise the major components 
+* Developers sometimes use acronyms to describe their stacks, though these are neither parallel nor exhaustive descriptions. For example, it's common to also use a PostgreSQL database with a stack but to leave the "P" out of the acronym (e.g. because "MERNP" sounds dumb)
+* Some common [stack acronyms](https://gist.github.com/Potherca/9552ff58fbbb026cec425fc528457e40) are:
+  * "FARM" - **F**ast**A**PI, **R**eact, **M**ongoDB (thus a Python server and a NoSQL Database)
+  * "MERN" - **M**ongoDB, **E**xpress, **R**eact, **N**ode.js (thus a JavaScript server and a NoSQL database)
+  * "MEAN" - **M**ongoDB, **E**xpress, **A**ngular, **N**ode.js
+  * "LAMP" - **L**inux, **A**pache, **M**ySQL, **P**HP (old school stack used in projects like v1 of thefacebook.com)
+* Some recommendations:
+  * [Full Stack Web Development With React by developedbyed](https://www.youtube.com/watch?v=4xduSsxa5Os&ab_channel=developedbyed) - YouTube video
+    * I haven't done this one, but I like Ed's videos in general
+  * [The MERN Fullstack Guide by Academind](https://www.udemy.com/course/react-nodejs-express-mongodb-the-mern-fullstack-guide/learn) - Udemy Course
 
 ### Deploying to the cloud
 * All things AWS... (section to be written)
