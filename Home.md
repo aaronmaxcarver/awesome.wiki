@@ -70,9 +70,10 @@
   * "MEAN" - **M**ongoDB, **E**xpress, **A**ngular, **N**ode.js
   * "LAMP" - **L**inux, **A**pache, **M**ySQL, **P**HP (old school stack used in projects like v1 of thefacebook.com)
 * Some recommendations:
-  * [Full Stack Web Development With React by developedbyed](https://www.youtube.com/watch?v=4xduSsxa5Os&ab_channel=developedbyed) - YouTube video
+  * ~3 hours - [Net Ninja MERN Stack Crash Course Tutorial](https://www.youtube.com/playlist?list=PL4cUxeGkcC9iJ_KkrkBZWZRHVwnzLIoUE)
+  * ~3 hours - [Full Stack Web Development With React by developedbyed](https://www.youtube.com/watch?v=4xduSsxa5Os&ab_channel=developedbyed)
     * I haven't done this one, but I like Ed's videos in general
-  * [The MERN Fullstack Guide by Academind](https://www.udemy.com/course/react-nodejs-express-mongodb-the-mern-fullstack-guide/learn) - Udemy Course
+  * ~20 hours - [The MERN Fullstack Guide by Academind](https://www.udemy.com/course/react-nodejs-express-mongodb-the-mern-fullstack-guide/learn)
 
 ### Deploying to the cloud
 * All things AWS... (section to be written)
