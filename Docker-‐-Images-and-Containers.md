@@ -5,10 +5,7 @@
   - is immutable
   - doesn't run - it's just a file. It's static
   - is built during CI/CD build time and stored in a registry like DockerHub or AWS ECR (Elastic Container Registry)
-- A **container** is a runtime instance of an image
-  - 
-  - interacts with the virutal machine and 
-  - is useful because it knows how to run on pretty much any virtual machine. So when deploying a "server" to the cloud (e.g. AWS ECS), it's typical to deploy a Docker container to EC2 or ECS or Kubernetes. 
+- A **container** is a runtime instance of an image. It's the standard unit of deployment for server code. It's started during CD/CD deploy time and runs for the lifetime of the server.
 
 ### Example stack
 - Node.js or Python server code
