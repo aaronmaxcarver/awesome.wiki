@@ -1,3 +1,12 @@
+### Learning Docker 
+- Short Courses Recommendations
+  - [Docker Crash Course](https://www.youtube.com/playlist?list=PL4cUxeGkcC9hxjeEtdHFNYMtCpjNBm3h7), ~2 hrs, YouTube - Net Ninja
+  - [Docker Crash Course](https://www.youtube.com/watch?v=pg19Z8LL06w), ~1 hr, YouTube - TechWorld with Nana
+  - [Docker Tutorial](https://www.youtube.com/watch?v=pTFZFxd4hOI&ab_channel=ProgrammingwithMosh), ~1 hr, YouTube - Mosh
+- Long Courses Recommendations
+  - [Docker & Kubernetes](https://www.udemy.com/course/docker-kubernetes-the-practical-guide/), Udemy - Academind
+  - [Docker Mastery](https://www.udemy.com/course/docker-mastery/), Udemy - Bret Fisher
+
 ### Installing Docker Desktop
 - If you are installing Docker Desktop for the first time, good luck! Do some Googling, praying, deep breathing...
   - [Docker](https://www.docker.com/)
@@ -29,15 +38,6 @@ Cannot connect to the Docker daemon at unix:///var/run/docker.sock. Is the docke
 ```
 CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES
 ```
-
-### Using Docker 
-- Short Courses Recommendations
-  - [Docker Crash Course](https://www.youtube.com/playlist?list=PL4cUxeGkcC9hxjeEtdHFNYMtCpjNBm3h7), ~2 hrs, YouTube - Net Ninja
-  - [Docker Crash Course](https://www.youtube.com/watch?v=pg19Z8LL06w), ~1 hr, YouTube - TechWorld with Nana
-  - [Docker Tutorial](https://www.youtube.com/watch?v=pTFZFxd4hOI&ab_channel=ProgrammingwithMosh), ~1 hr, YouTube - Mosh
-- Long Courses Recommendations
-  - [Docker & Kubernetes](https://www.udemy.com/course/docker-kubernetes-the-practical-guide/), Udemy - Academind
-  - [Docker Mastery](https://www.udemy.com/course/docker-mastery/), Udemy - Bret Fisher
 
 ### Other
 - Note that in practice, most container orchestration services ([AWS ECS](https://aws.amazon.com/ecs/), [Kubernetes](https://kubernetes.io/)) use the [containerd](https://containerd.io/) (pronounced "container d") runtime which 
