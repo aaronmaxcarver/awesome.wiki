@@ -7,20 +7,14 @@
   - is built during CI/CD build time and stored in a registry like DockerHub or AWS ECR (Elastic Container Registry)
 - A **container** is a runtime instance of an image. It's the standard unit of deployment for server code. It's started during CD/CD deploy time and runs for the lifetime of the server.
 
-### Example stack
-- Node.js or Python server code
-- Container based on a Docker image
+### Example stack, from top to bottom
+- Server code, e.g. Node.js Express or Python FastAPI
+- Container (based on a Docker image)
 - containerd runtime
-- virtual machine running an OS
-  - OS e.g. [Amazon Linux 2023](https://aws.amazon.com/linux/amazon-linux-2023/)
-  - Often packaged as "AMIs" (Amazon Machine Image), e.g. [Amazon EKS optimized AMazon Linux
+- virtual machine (which probably runs an OS, e.g [Amazon Linux 2023](https://aws.amazon.com/linux/amazon-linux-2023/)) 
 - [Hypervisor](https://aws.amazon.com/what-is/hypervisor) - decouples hardware from software. It's like setting up an API whereby a single physical server can support multiple virtual machines. AWS has used [xen](https://xenproject.org/) and their own [Nitro](https://aws.amazon.com/ec2/nitro/) hypervisor (I don't know much about these, just mentioning the names here)
-- Firmware
+- Firmware - mysterious
 - Hardware in AWS Data Centers, e.g. processors from [Intel](https://aws.amazon.com/intel)
-
-- Once the container is built, the server code is started and runs inside the container for the lifetime of the server.
-
-- A common 
 
 ### Learning Docker 
 - Short Courses Recommendations
