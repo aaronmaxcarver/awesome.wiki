@@ -46,6 +46,7 @@
     * [Net Ninja's Node.js Crash Course Tutorial](https://youtube.com/playlist?list=PL4cUxeGkcC9jsz4LDYc6kv3ymONOKxwBU)
     * [Academind's NodeJS - The Complete Guide](https://www.udemy.com/course/nodejs-the-complete-guide/)
   * If you want to use Python instead of JavaScript for the backend, use [FastAPI](https://fastapi.tiangolo.com/). Just go use the FastAPI docs, they're amazing.
+  * Docker - see this [page](https://github.com/aaronmaxcarver/awesome/wiki/Docker)
 * **Backend - Database**
   * [PostgreSQL](https://www.postgresql.org/)
     * [pgadmin](https://www.pgadmin.org/download/) - a GUI for interacting with a postgres database
