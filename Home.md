@@ -41,6 +41,7 @@
   * [Tailwind CSS](https://tailwindcss.com/)
     * [Net Ninja's Tailwind CSS Tutorial](https://youtube.com/playlist?list=PL4cUxeGkcC9gpXORlEHjc5bgnIi5HEGhw)
   * At some point, switch from Create React App to [Vite](https://vitejs.dev/)
+  * At some point, start using TypeScript ([Net Ninja Tutorial Playlist](https://www.youtube.com/playlist?list=PL4cUxeGkcC9gNhFQgS4edYLqP7LkZcFMN))
 * **Backend - Server**
   * [Node.js](https://nodejs.org/en) + [Express](https://expressjs.com/)
     * [Net Ninja's Node.js Crash Course Tutorial](https://youtube.com/playlist?list=PL4cUxeGkcC9jsz4LDYc6kv3ymONOKxwBU)
